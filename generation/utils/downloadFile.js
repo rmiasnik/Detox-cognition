@@ -2,7 +2,7 @@ const cp = require('child_process');
 const os = require('os');
 const fs = require('fs');
 const URL = require('url');
-const uuidv4 = require('uuid/v4');
+const { v4: uuidv4 } = require('uuid');
 
 function dumpCertificate(url, port = 443) {
   const execOptions = {

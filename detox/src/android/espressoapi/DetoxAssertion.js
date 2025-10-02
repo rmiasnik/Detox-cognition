@@ -30,7 +30,6 @@ class DetoxAssertion {
       }]
     };
   }
-
   static assertNotVisible(viewInteraction) {
     return {
       target: {
@@ -44,7 +43,6 @@ class DetoxAssertion {
       }]
     };
   }
-
   static assertNotExists(viewInteraction) {
     return {
       target: {
@@ -58,7 +56,6 @@ class DetoxAssertion {
       }]
     };
   }
-
   static waitForAssertMatcher(viewInteraction, viewMatcher, timeoutSeconds) {
     if (typeof timeoutSeconds !== "number") throw new Error("timeoutSeconds should be a number, but got " + (timeoutSeconds + (" (" + (typeof timeoutSeconds + ")"))));
     return {
@@ -79,7 +76,6 @@ class DetoxAssertion {
       }]
     };
   }
-
   static waitForAssertMatcherWithSearchAction(viewInteraction, viewMatcher, searchAction, searchMatcher
   ) {
     return {
@@ -101,7 +97,5 @@ class DetoxAssertion {
       }]
     };
   }
-
 }
-
 module.exports = DetoxAssertion;

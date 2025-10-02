@@ -29,7 +29,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForAccessibilityLabel(label, isRegex) {
     if (typeof label !== "string") throw new Error("label should be a string, but got " + (label + (" (" + (typeof label + ")"))));
     if (typeof isRegex !== "boolean") throw new Error("isRegex should be a boolean, but got " + (isRegex + (" (" + (typeof isRegex + ")"))));
@@ -45,7 +44,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForShallowAccessibilityLabel(label, isRegex) {
     if (typeof label !== "string") throw new Error("label should be a string, but got " + (label + (" (" + (typeof label + ")"))));
     if (typeof isRegex !== "boolean") throw new Error("isRegex should be a boolean, but got " + (isRegex + (" (" + (typeof isRegex + ")"))));
@@ -61,7 +59,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForContentDescription(contentDescription) {
     if (typeof contentDescription !== "string") throw new Error("contentDescription should be a string, but got " + (contentDescription + (" (" + (typeof contentDescription + ")"))));
     return {
@@ -73,7 +70,6 @@ class DetoxMatcher {
       args: [contentDescription]
     };
   }
-
   static matcherForTestId(testId, isRegex) {
     if (typeof testId !== "string") throw new Error("testId should be a string, but got " + (testId + (" (" + (typeof testId + ")"))));
     if (typeof isRegex !== "boolean") throw new Error("isRegex should be a boolean, but got " + (isRegex + (" (" + (typeof isRegex + ")"))));
@@ -89,7 +85,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForToggleable(value) {
     if (typeof value !== "boolean") throw new Error("value should be a boolean, but got " + (value + (" (" + (typeof value + ")"))));
     return {
@@ -104,7 +99,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForAnd(m1, m2) {
     return {
       target: {
@@ -121,7 +115,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForOr(m1, m2) {
     return {
       target: {
@@ -138,7 +131,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForNot(m) {
     return {
       target: {
@@ -152,7 +144,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherWithAncestor(m, ancestorMatcher) {
     return {
       target: {
@@ -169,7 +160,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherWithDescendant(m, descendantMatcher) {
     return {
       target: {
@@ -186,7 +176,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForClass(className) {
     if (typeof className !== "string") throw new Error("className should be a string, but got " + (className + (" (" + (typeof className + ")"))));
     return {
@@ -198,7 +187,6 @@ class DetoxMatcher {
       args: [className]
     };
   }
-
   static matcherForSufficientlyVisible(pct) {
     if (typeof pct !== "number") throw new Error("pct should be a number, but got " + (pct + (" (" + (typeof pct + ")"))));
     return {
@@ -213,7 +201,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForNotVisible() {
     return {
       target: {
@@ -224,7 +211,6 @@ class DetoxMatcher {
       args: []
     };
   }
-
   static matcherForNotNull() {
     return {
       target: {
@@ -235,7 +221,6 @@ class DetoxMatcher {
       args: []
     };
   }
-
   static matcherForNull() {
     return {
       target: {
@@ -246,7 +231,6 @@ class DetoxMatcher {
       args: []
     };
   }
-
   static matcherForAtIndex(index, innerMatcher) {
     if (typeof index !== "number") throw new Error("index should be a number, but got " + (index + (" (" + (typeof index + ")"))));
     return {
@@ -264,7 +248,6 @@ class DetoxMatcher {
       }]
     };
   }
-
   static matcherForAnything() {
     return {
       target: {
@@ -275,7 +258,6 @@ class DetoxMatcher {
       args: []
     };
   }
-
   static matcherForFocus() {
     return {
       target: {
@@ -286,7 +268,6 @@ class DetoxMatcher {
       args: []
     };
   }
-
   static matcherForSliderPosition(position, tolerance) {
     if (typeof position !== "number") throw new Error("position should be a number, but got " + (position + (" (" + (typeof position + ")"))));
     if (typeof tolerance !== "number") throw new Error("tolerance should be a number, but got " + (tolerance + (" (" + (typeof tolerance + ")"))));
@@ -305,7 +286,5 @@ class DetoxMatcher {
       }]
     };
   }
-
 }
-
 module.exports = DetoxMatcher;

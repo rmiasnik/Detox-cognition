@@ -17,7 +17,6 @@ class DetoxViewActions {
       args: []
     };
   }
-
   static typeText(text) {
     if (typeof text !== "string") throw new Error("text should be a string, but got " + (text + (" (" + (typeof text + ")"))));
     return {
@@ -29,7 +28,5 @@ class DetoxViewActions {
       args: [text]
     };
   }
-
 }
-
 module.exports = DetoxViewActions;

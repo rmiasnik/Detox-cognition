@@ -25,7 +25,6 @@ class DetoxGenymotionManager {
       }]
     };
   }
-
   static getGenymotionManager() {
     return {
       target: {
@@ -36,7 +35,5 @@ class DetoxGenymotionManager {
       args: []
     };
   }
-
 }
-
 module.exports = DetoxGenymotionManager;

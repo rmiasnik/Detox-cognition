@@ -24,7 +24,6 @@ class ViewActions {
       args: []
     };
   }
-
   static actionWithAssertions(viewAction) {
     return {
       target: {
@@ -35,7 +34,6 @@ class ViewActions {
       args: [viewAction]
     };
   }
-
   static clearText() {
     return {
       target: {
@@ -46,7 +44,6 @@ class ViewActions {
       args: []
     };
   }
-
   static click(inputDevice, buttonState) {
     function click2(inputDevice, buttonState) {
       if (typeof inputDevice !== "number") throw new Error("inputDevice should be a number, but got " + (inputDevice + (" (" + (typeof inputDevice + ")"))));
@@ -66,7 +63,6 @@ class ViewActions {
         }]
       };
     }
-
     function click0() {
       return {
         target: {
@@ -77,7 +73,6 @@ class ViewActions {
         args: []
       };
     }
-
     function click1(rollbackAction) {
       return {
         target: {
@@ -88,20 +83,16 @@ class ViewActions {
         args: [rollbackAction]
       };
     }
-
     if (arguments.length === 2) {
       return click2.apply(null, arguments);
     }
-
     if (arguments.length === 0) {
       return click0.apply(null, arguments);
     }
-
     if (arguments.length === 1) {
       return click1.apply(null, arguments);
     }
   }
-
   static swipeLeft() {
     return {
       target: {
@@ -112,7 +103,6 @@ class ViewActions {
       args: []
     };
   }
-
   static swipeRight() {
     return {
       target: {
@@ -123,7 +113,6 @@ class ViewActions {
       args: []
     };
   }
-
   static swipeDown() {
     return {
       target: {
@@ -134,7 +123,6 @@ class ViewActions {
       args: []
     };
   }
-
   static swipeUp() {
     return {
       target: {
@@ -145,7 +133,6 @@ class ViewActions {
       args: []
     };
   }
-
   static closeSoftKeyboard() {
     return {
       target: {
@@ -156,7 +143,6 @@ class ViewActions {
       args: []
     };
   }
-
   static pressImeActionButton() {
     return {
       target: {
@@ -167,7 +153,6 @@ class ViewActions {
       args: []
     };
   }
-
   static pressBack() {
     return {
       target: {
@@ -178,7 +163,6 @@ class ViewActions {
       args: []
     };
   }
-
   static pressBackUnconditionally() {
     return {
       target: {
@@ -189,7 +173,6 @@ class ViewActions {
       args: []
     };
   }
-
   static pressMenuKey() {
     return {
       target: {
@@ -200,7 +183,6 @@ class ViewActions {
       args: []
     };
   }
-
   static pressKey(keyCode) {
     if (typeof keyCode !== "number") throw new Error("keyCode should be a number, but got " + (keyCode + (" (" + (typeof keyCode + ")"))));
     return {
@@ -215,7 +197,6 @@ class ViewActions {
       }]
     };
   }
-
   static doubleClick() {
     return {
       target: {
@@ -226,7 +207,6 @@ class ViewActions {
       args: []
     };
   }
-
   static longClick() {
     return {
       target: {
@@ -237,7 +217,6 @@ class ViewActions {
       args: []
     };
   }
-
   static scrollTo() {
     return {
       target: {
@@ -248,7 +227,6 @@ class ViewActions {
       args: []
     };
   }
-
   static typeTextIntoFocusedView(stringToBeTyped) {
     if (typeof stringToBeTyped !== "string") throw new Error("stringToBeTyped should be a string, but got " + (stringToBeTyped + (" (" + (typeof stringToBeTyped + ")"))));
     return {
@@ -260,7 +238,6 @@ class ViewActions {
       args: [stringToBeTyped]
     };
   }
-
   static typeText(stringToBeTyped) {
     if (typeof stringToBeTyped !== "string") throw new Error("stringToBeTyped should be a string, but got " + (stringToBeTyped + (" (" + (typeof stringToBeTyped + ")"))));
     return {
@@ -272,7 +249,6 @@ class ViewActions {
       args: [stringToBeTyped]
     };
   }
-
   static replaceText(stringToBeSet) {
     if (typeof stringToBeSet !== "string") throw new Error("stringToBeSet should be a string, but got " + (stringToBeSet + (" (" + (typeof stringToBeSet + ")"))));
     return {
@@ -284,7 +260,6 @@ class ViewActions {
       args: [stringToBeSet]
     };
   }
-
   static openLinkWithText(linkText) {
     if (typeof linkText !== "string") throw new Error("linkText should be a string, but got " + (linkText + (" (" + (typeof linkText + ")"))));
     return {
@@ -296,7 +271,6 @@ class ViewActions {
       args: [linkText]
     };
   }
-
   static openLinkWithUri(uri) {
     if (typeof uri !== "string") throw new Error("uri should be a string, but got " + (uri + (" (" + (typeof uri + ")"))));
     return {
@@ -308,7 +282,6 @@ class ViewActions {
       args: [uri]
     };
   }
-
   static repeatedlyUntil(action, desiredStateMatcher, maxAttempts) {
     if (typeof maxAttempts !== "number") throw new Error("maxAttempts should be a number, but got " + (maxAttempts + (" (" + (typeof maxAttempts + ")"))));
     return {
@@ -326,7 +299,5 @@ class ViewActions {
       }]
     };
   }
-
 }
-
 module.exports = ViewActions;

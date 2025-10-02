@@ -14,7 +14,6 @@ class WebElement {
       args: []
     };
   }
-
   static typeText(element, text) {
     if (typeof text !== "string") throw new Error("text should be a string, but got " + (text + (" (" + (typeof text + ")"))));
     return {
@@ -23,7 +22,6 @@ class WebElement {
       args: [text]
     };
   }
-
   static replaceText(element, text) {
     if (typeof text !== "string") throw new Error("text should be a string, but got " + (text + (" (" + (typeof text + ")"))));
     return {
@@ -32,7 +30,6 @@ class WebElement {
       args: [text]
     };
   }
-
   static clearText(element) {
     return {
       target: element,
@@ -40,7 +37,6 @@ class WebElement {
       args: []
     };
   }
-
   static scrollToView(element) {
     return {
       target: element,
@@ -48,7 +44,6 @@ class WebElement {
       args: []
     };
   }
-
   static getText(element) {
     return {
       target: element,
@@ -56,7 +51,6 @@ class WebElement {
       args: []
     };
   }
-
   static runScript(element, script) {
     if (typeof script !== "string") throw new Error("script should be a string, but got " + (script + (" (" + (typeof script + ")"))));
     return {
@@ -65,21 +59,17 @@ class WebElement {
       args: [script]
     };
   }
-
   static runScriptWithArgs(element, script, args) {
     if (typeof script !== "string") throw new Error("script should be a string, but got " + (script + (" (" + (typeof script + ")"))));
-
     if (typeof args !== 'object' || !Array.isArray(args)) {
       throw new Error('args must be an array, got ' + typeof args);
     }
-
     return {
       target: element,
       method: "runScriptWithArgs",
       args: [script, args]
     };
   }
-
   static getCurrentUrl(element) {
     return {
       target: element,
@@ -87,7 +77,6 @@ class WebElement {
       args: []
     };
   }
-
   static getTitle(element) {
     return {
       target: element,
@@ -95,7 +84,5 @@ class WebElement {
       args: []
     };
   }
-
 }
-
 module.exports = WebElement;

@@ -14,7 +14,6 @@ class Detox {
       args: []
     };
   }
-
   static runDetoxTests(element) {
     return {
       target: element,
@@ -22,7 +21,6 @@ class Detox {
       args: []
     };
   }
-
   static launchMainActivity() {
     return {
       target: {
@@ -33,7 +31,6 @@ class Detox {
       args: []
     };
   }
-
   static startActivityFromUrl(url) {
     if (typeof url !== "string") throw new Error("url should be a string, but got " + (url + (" (" + (typeof url + ")"))));
     return {
@@ -45,7 +42,6 @@ class Detox {
       args: [url]
     };
   }
-
   static startActivityFromNotification(dataFilePath) {
     if (typeof dataFilePath !== "string") throw new Error("dataFilePath should be a string, but got " + (dataFilePath + (" (" + (typeof dataFilePath + ")"))));
     return {
@@ -57,7 +53,6 @@ class Detox {
       args: [dataFilePath]
     };
   }
-
   static getAppContext() {
     return {
       target: {
@@ -68,7 +63,6 @@ class Detox {
       args: []
     };
   }
-
   static generateViewHierarchyXml(shouldInjectTestIds) {
     if (typeof shouldInjectTestIds !== "boolean") throw new Error("shouldInjectTestIds should be a boolean, but got " + (shouldInjectTestIds + (" (" + (typeof shouldInjectTestIds + ")"))));
     return {
@@ -83,7 +77,5 @@ class Detox {
       }]
     };
   }
-
 }
-
 module.exports = Detox;

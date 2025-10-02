@@ -27,7 +27,6 @@ class EspressoDetox {
       }, action]
     };
   }
-
   static changeOrientation(orientation) {
     if (typeof orientation !== "number") throw new Error("orientation should be a number, but got " + (orientation + (" (" + (typeof orientation + ")"))));
     return {
@@ -42,7 +41,6 @@ class EspressoDetox {
       }]
     };
   }
-
   static setSynchronization(enabled) {
     if (typeof enabled !== "boolean") throw new Error("enabled should be a boolean, but got " + (enabled + (" (" + (typeof enabled + ")"))));
     return {
@@ -57,12 +55,10 @@ class EspressoDetox {
       }]
     };
   }
-
   static setURLBlacklist(urls) {
     if (typeof urls !== 'object' || !Array.isArray(urls)) {
       throw new Error('urls must be an array, got ' + typeof urls);
     }
-
     return {
       target: {
         type: "Class",
@@ -72,7 +68,6 @@ class EspressoDetox {
       args: [urls]
     };
   }
-
   static tap(x, y, shouldIgnoreStatusBar) {
     if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
     if (typeof y !== "number") throw new Error("y should be a number, but got " + (y + (" (" + (typeof y + ")"))));
@@ -95,7 +90,6 @@ class EspressoDetox {
       }]
     };
   }
-
   static longPress(x, y, shouldIgnoreStatusBar) {
     function longPress3(x, y, shouldIgnoreStatusBar) {
       if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
@@ -119,7 +113,6 @@ class EspressoDetox {
         }]
       };
     }
-
     function longPress4(x, y, duration, shouldIgnoreStatusBar) {
       if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
       if (typeof y !== "number") throw new Error("y should be a number, but got " + (y + (" (" + (typeof y + ")"))));
@@ -146,16 +139,12 @@ class EspressoDetox {
         }]
       };
     }
-
     if (arguments.length === 3) {
       return longPress3.apply(null, arguments);
     }
-
     if (arguments.length === 4) {
       return longPress4.apply(null, arguments);
     }
   }
-
 }
-
 module.exports = EspressoDetox;

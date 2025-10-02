@@ -48,7 +48,6 @@ class DetoxAction {
       }]
     };
   }
-
   static tapAtLocation(x, y) {
     if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
     if (typeof y !== "number") throw new Error("y should be a number, but got " + (y + (" (" + (typeof y + ")"))));
@@ -67,7 +66,6 @@ class DetoxAction {
       }]
     };
   }
-
   static createCoordinatesProvider(x, y) {
     if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
     if (typeof y !== "number") throw new Error("y should be a number, but got " + (y + (" (" + (typeof y + ")"))));
@@ -86,7 +84,6 @@ class DetoxAction {
       }]
     };
   }
-
   static scrollToEdge(edge, startOffsetPercentX, startOffsetPercentY) {
     if (typeof edge !== "string") throw new Error("edge should be a string, but got " + (edge + (" (" + (typeof edge + ")"))));
     if (typeof startOffsetPercentX !== "number") throw new Error("startOffsetPercentX should be a number, but got " + (startOffsetPercentX + (" (" + (typeof startOffsetPercentX + ")"))));
@@ -109,7 +106,6 @@ class DetoxAction {
       }]
     };
   }
-
   static scrollInDirection(direction, amountInDP, startOffsetPercentX, startOffsetPercentY) {
     if (typeof direction !== "string") throw new Error("direction should be a string, but got " + (direction + (" (" + (typeof direction + ")"))));
     if (typeof amountInDP !== "number") throw new Error("amountInDP should be a number, but got " + (amountInDP + (" (" + (typeof amountInDP + ")"))));
@@ -136,7 +132,6 @@ class DetoxAction {
       }]
     };
   }
-
   static scrollInDirectionStaleAtEdge(direction, amountInDP, startOffsetPercentX, startOffsetPercentY) {
     if (typeof direction !== "string") throw new Error("direction should be a string, but got " + (direction + (" (" + (typeof direction + ")"))));
     if (typeof amountInDP !== "number") throw new Error("amountInDP should be a number, but got " + (amountInDP + (" (" + (typeof amountInDP + ")"))));
@@ -163,7 +158,6 @@ class DetoxAction {
       }]
     };
   }
-
   static swipeInDirection(direction, fast, normalizedOffset, normalizedStartingPointX, normalizedStartingPointY) {
     if (typeof direction !== "string") throw new Error("direction should be a string, but got " + (direction + (" (" + (typeof direction + ")"))));
     if (typeof fast !== "boolean") throw new Error("fast should be a boolean, but got " + (fast + (" (" + (typeof fast + ")"))));
@@ -194,7 +188,6 @@ class DetoxAction {
       }]
     };
   }
-
   static getAttributes() {
     return {
       target: {
@@ -205,7 +198,6 @@ class DetoxAction {
       args: []
     };
   }
-
   static scrollToIndex(index) {
     if (typeof index !== "number") throw new Error("index should be a number, but got " + (index + (" (" + (typeof index + ")"))));
     return {
@@ -220,7 +212,6 @@ class DetoxAction {
       }]
     };
   }
-
   static setDatePickerDate(dateString, formatString) {
     if (typeof dateString !== "string") throw new Error("dateString should be a string, but got " + (dateString + (" (" + (typeof dateString + ")"))));
     if (typeof formatString !== "string") throw new Error("formatString should be a string, but got " + (formatString + (" (" + (typeof formatString + ")"))));
@@ -233,7 +224,6 @@ class DetoxAction {
       args: [dateString, formatString]
     };
   }
-
   static adjustSliderToPosition(newPosition) {
     return {
       target: {
@@ -247,7 +237,6 @@ class DetoxAction {
       }]
     };
   }
-
   static longPressAndDrag(duration, normalizedPositionX, normalizedPositionY, targetElement, normalizedTargetPositionX, normalizedTargetPositionY, isFast, holdDuration) {
     if (typeof duration !== "number") throw new Error("duration should be a number, but got " + (duration + (" (" + (typeof duration + ")"))));
     if (typeof normalizedPositionX !== "number") throw new Error("normalizedPositionX should be a number, but got " + (normalizedPositionX + (" (" + (typeof normalizedPositionX + ")"))));
@@ -289,7 +278,6 @@ class DetoxAction {
       }]
     };
   }
-
   static longPress() {
     function longPress0() {
       return {
@@ -301,7 +289,6 @@ class DetoxAction {
         args: []
       };
     }
-
     function longPress1(duration) {
       if (typeof duration !== "number") throw new Error("duration should be a number, but got " + (duration + (" (" + (typeof duration + ")"))));
       return {
@@ -316,7 +303,6 @@ class DetoxAction {
         }]
       };
     }
-
     function longPress2(x, y) {
       if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
       if (typeof y !== "number") throw new Error("y should be a number, but got " + (y + (" (" + (typeof y + ")"))));
@@ -335,7 +321,6 @@ class DetoxAction {
         }]
       };
     }
-
     function longPress3(x, y, duration) {
       if (typeof x !== "number") throw new Error("x should be a number, but got " + (x + (" (" + (typeof x + ")"))));
       if (typeof y !== "number") throw new Error("y should be a number, but got " + (y + (" (" + (typeof y + ")"))));
@@ -358,24 +343,19 @@ class DetoxAction {
         }]
       };
     }
-
     if (arguments.length === 0) {
       return longPress0.apply(null, arguments);
     }
-
     if (arguments.length === 1) {
       return longPress1.apply(null, arguments);
     }
-
     if (arguments.length === 2) {
       return longPress2.apply(null, arguments);
     }
-
     if (arguments.length === 3) {
       return longPress3.apply(null, arguments);
     }
   }
-
   static takeViewScreenshot() {
     return {
       target: {
@@ -386,7 +366,6 @@ class DetoxAction {
       args: []
     };
   }
-
   static accessibilityAction(actionName) {
     if (typeof actionName !== "string") throw new Error("actionName should be a string, but got " + (actionName + (" (" + (typeof actionName + ")"))));
     return {
@@ -398,7 +377,6 @@ class DetoxAction {
       args: [actionName]
     };
   }
-
   static parseDateISO8601(dateString) {
     if (typeof dateString !== "string") throw new Error("dateString should be a string, but got " + (dateString + (" (" + (typeof dateString + ")"))));
     return {
@@ -410,7 +388,5 @@ class DetoxAction {
       args: [dateString]
     };
   }
-
 }
-
 module.exports = DetoxAction;

@@ -18,7 +18,6 @@ class WebViewElement {
         }]
       };
     }
-
     function element3(element, webMatcher, index) {
       if (typeof index !== "number") throw new Error("index should be a number, but got " + (index + (" (" + (typeof index + ")"))));
       return {
@@ -33,16 +32,12 @@ class WebViewElement {
         }]
       };
     }
-
     if (arguments.length === 2) {
       return element2.apply(null, arguments);
     }
-
     if (arguments.length === 3) {
       return element3.apply(null, arguments);
     }
   }
-
 }
-
 module.exports = WebViewElement;

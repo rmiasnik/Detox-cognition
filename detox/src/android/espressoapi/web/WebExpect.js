@@ -14,7 +14,6 @@ class WebExpect {
       args: []
     };
   }
-
   static toExist(element) {
     return {
       target: element,
@@ -22,7 +21,6 @@ class WebExpect {
       args: []
     };
   }
-
   static toHaveText(element, text) {
     if (typeof text !== "string") throw new Error("text should be a string, but got " + (text + (" (" + (typeof text + ")"))));
     return {
@@ -31,7 +29,6 @@ class WebExpect {
       args: [text]
     };
   }
-
   static toNotHaveText(element, text) {
     if (typeof text !== "string") throw new Error("text should be a string, but got " + (text + (" (" + (typeof text + ")"))));
     return {
@@ -40,7 +37,5 @@ class WebExpect {
       args: [text]
     };
   }
-
 }
-
 module.exports = WebExpect;

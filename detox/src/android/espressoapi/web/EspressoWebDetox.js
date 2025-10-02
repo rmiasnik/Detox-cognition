@@ -25,7 +25,6 @@ class EspressoWebDetox {
         args: []
       };
     }
-
     function getWebView1(matcher) {
       return {
         target: {
@@ -39,16 +38,13 @@ class EspressoWebDetox {
         }]
       };
     }
-
     if (arguments.length === 0) {
       return getWebView0.apply(null, arguments);
     }
-
     if (arguments.length === 1) {
       return getWebView1.apply(null, arguments);
     }
   }
-
   static expect(webElement) {
     return {
       target: {
@@ -62,7 +58,5 @@ class EspressoWebDetox {
       }]
     };
   }
-
 }
-
 module.exports = EspressoWebDetox;
