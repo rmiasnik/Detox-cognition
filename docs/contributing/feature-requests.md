@@ -28,5 +28,7 @@ Just as in general feedback, make sure your feature request is:
 By making your feedback as clear and detailed as possible, you'll greatly assist the maintainers in understanding and potentially implementing your suggestion.
 
 [GitHub Issues]: https://github.com/wix/Detox/issues
+
 [Twitter]: https://twitter.com/detoxe2e
+
 [Discord]: https://discord.gg/CkD5QKheF5

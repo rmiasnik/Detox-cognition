@@ -39,4 +39,5 @@ Every PR requires approval from a maintainer before it can be merged.
 However, we encourage the community to review and provide feedback on PRs. Helping with the review process not only improves the quality of the code changes, but also helps the maintainers by reducing the workload.
 
 [Documentation Changes]: ../documentation.md
+
 [Submitting Pull Requests]: ./submitting-pull-requests.md

@@ -40,5 +40,7 @@ More details on good commit messages can be found [here](https://www.conventiona
 - Provide a clear description of your changes and any necessary context.
 
 [Documentation Changes]: ../documentation.md
+
 [Discord Server]: https://discord.gg/CkD5QKheF5
+
 [issue on GitHub]: https://github.com/wix/Detox/issues/new/choose

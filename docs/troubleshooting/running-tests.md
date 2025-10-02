@@ -52,9 +52,9 @@ This can be a result of various reasons. It is generally up to you to debug and 
 ### Issue
 
 - **The test runs and at some point the app gets stuck on the same screen / state until the end of the test** - for example, displaying a loader animation. This can be observed directly if Detox is run locally, or otherwise post-factum by checking Detox's [video recording artifact](https://wix.github.io/Detox/docs/config/artifacts/#enabling-artifacts):
-  
+
   ![App loader example](../img/app-loader.jpeg)
-  
+
 - Detox logs might also show synchronization warnings, repeatedly. For example:
 
   ```plain text
@@ -89,7 +89,7 @@ This might be related somehow to your test code, but **could definitely stem fro
 Either one of the following 2 scenarios:
 
 1. The test runs, the app starts on the device and is maybe even being successfully navigated-through by the test, onto an inner screen; The app/screen opens properly and you know for sure that your element matcher is spot-on - **yet Detox says the element cannot be found (this can even happen intermittently, in a flaky test).**
-2. The test runs, the app starts and displays a transient UI element for a limited amount of time and is then removed automatically. For example: A _Toast_ element. Another example: A temporary "Success" cheering-effect that fades out to the screen below:
+1. The test runs, the app starts and displays a transient UI element for a limited amount of time and is then removed automatically. For example: A _Toast_ element. Another example: A temporary "Success" cheering-effect that fades out to the screen below:
 
    ![Transient UI element](../img/transient-ui-element.png)
 
@@ -100,8 +100,8 @@ For the 1st option, you'd have to go deeper by exploring the possibility of disa
 As for the 2nd option -
 
 1. If possible, start by revisiting your matching technique, as explained in the dedicated [matching troubleshooting guide](./element-matching.md).
-2. If that doesn't solve it, consider switching to using `waitFor()` (see below).
-3. If all fails, consider [disabling synchronization](./synchronization.md#last-resort-Switching-to-manual-synchronization) altogether.
+1. If that doesn't solve it, consider switching to using `waitFor()` (see below).
+1. If all fails, consider [disabling synchronization](./synchronization.md#last-resort-Switching-to-manual-synchronization) altogether.
 
 #### Switching to the polling-based `waitFor()` API's
 

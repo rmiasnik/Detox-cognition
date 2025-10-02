@@ -13,7 +13,7 @@ Fortunately, Detox - which comes with a gray-box approach, cleverly performs the
 While Detox's auto-synchronization mechanism is powerful and efficient, it does come with at least one caveat: **It imposes strictness over the app's behavior.** By default, Detox will fail your tests (i.e. due to a wait-for-idle **time-out**), if, for example, following an app launch or a navigation to a new screen, timers or animations continue to run endlessly. While this could be considered an advantage (e.g. finding an animation or timer management leakage!), these type of issues may not:
 
 1. Be specifically related to the main coverage goal of your test.
-2. Be directly visible to or considered a significant bug by the end user.
+1. Be directly visible to or considered a significant bug by the end user.
 
 Therefore, it may be something some would want to be able to limit or completely opt-out of. With this in mind, let's review the possible ways of mitigation, aimed at either finding and fixing a bug, or allowing for it to be overlooked.
 
@@ -58,7 +58,7 @@ await device.launchApp({
 
 First and foremost, as explained, an app's inability to go idle might be an indication of that some resources are _unnecessarily_ busy. Therefore, whether it's a network request that's been left unacknowledged, or an endless loader -
 
-**The best solution is to fix the problem! :construction_worker:**
+**The best solution is to fix the problem! :construction\_worker:**
 
 #### Dealing with endless animation bugs (e.g. loaders)
 
@@ -135,11 +135,11 @@ These types of animations can be difficult to track down, and sometimes fix.
    You might actually be able to see the animation in your own eyes, or witness Detox getting unblocked as your interactions release an otherwise endless loader._
    _Do this iteratively until the exact animating UI element can be pinpointed._
 
-2. _Run the test and [generate a view-hierarchy](../api/device.md#devicecaptureviewhierarchyname) at the right timing, then inspect your app's layout in xcode's powerful view-hierarchy inspector_. Look for off-screen or obscured elements.
+1. _Run the test and [generate a view-hierarchy](../api/device.md#devicecaptureviewhierarchyname) at the right timing, then inspect your app's layout in xcode's powerful view-hierarchy inspector_. Look for off-screen or obscured elements.
 
-3. _Run your app (without Detox) on Android in debug mode using Android Studio, and use its fancy [Layout Inspector](https://developer.android.com/studio/debug/layout-inspector) tool in order to inspect your app._
+1. _Run your app (without Detox) on Android in debug mode using Android Studio, and use its fancy [Layout Inspector](https://developer.android.com/studio/debug/layout-inspector) tool in order to inspect your app._
 
-4. _Perform a "binary search" over the screen's content: Remove big blocks of content from it intermittently, rerunning the failing test each time, until synchronization stops blocking you. Then, slowly bring back repeatedly smaller and smaller sub-elements of the UI to see which one retriggers synchronization blockage. Eventually, you could pinpoint the exact culprit._
+1. _Perform a "binary search" over the screen's content: Remove big blocks of content from it intermittently, rerunning the failing test each time, until synchronization stops blocking you. Then, slowly bring back repeatedly smaller and smaller sub-elements of the UI to see which one retriggers synchronization blockage. Eventually, you could pinpoint the exact culprit._
 
 #### Dealing with network synchronization issues
 
@@ -166,14 +166,14 @@ await device.setURLBlacklist([]);
 
 By default, Detox is designed to ignore JavaScript's `setInterval()` and will only wait for `setTimeout()`'s **of up to 1.5 seconds**.
 
-*If you have an endless polling loop with short intervals implemented with `setTimeout`, switch the implementation to `setInterval`. If possible, avoid aggressive polling in your app altogether, the poor single JavaScript thread we have doesn’t like it.*
+_If you have an endless polling loop with short intervals implemented with `setTimeout`, switch the implementation to `setInterval`. If possible, avoid aggressive polling in your app altogether, the poor single JavaScript thread we have doesn’t like it._
 
 #### Last resort: Switching to manual synchronization
 
 Disabling automatic synchronization makes sense in two cases:
 
 1. You have a synchronization problem (as explained above) but you can't find the source of the problem, or simply decide not to fix it (temporarily...)
-2. You have a screen with a transient element, such as a toast or a cheering UI element, that is displayed temporarily and disappears automatically:
+1. You have a screen with a transient element, such as a toast or a cheering UI element, that is displayed temporarily and disappears automatically:
 
    ![Transient UI element](../img/transient-ui-element.png)
 

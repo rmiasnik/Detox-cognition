@@ -142,9 +142,15 @@ npm run ci:android
 Refer to the scripts `scripts/ci.ios.sh` and `scripts/ci.android.sh` to see how we run the tests on our CI.
 
 [test app]: https://github.com/wix/Detox/tree/master/detox/test
+
 [DetoxSync]: https://github.com/wix/DetoxSync
+
 [`detox/test/e2e/detox.config.js`]: https://github.com/wix/Detox/blob/6e87dc13826341dba21ed0a732e5b57efa08e7b5/detox/test/e2e/detox.config.js#L137
+
 [ESLint]: https://eslint.org/
+
 [Jest]: https://jestjs.io/
+
 [`detox/package.json`]: https://github.com/wix/Detox/blob/master/detox/package.json
+
 [`detox/test/package.json`]: https://github.com/wix/Detox/blob/master/detox/test/package.json

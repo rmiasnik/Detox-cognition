@@ -245,7 +245,7 @@ Type the specified text into the element.
 await web.element(by.web.id('identifier')).typeText('Hello World!');
 ```
 
-Supports [`asSecured()`] on **iOS only**:  
+Supports [`asSecured()`] on **iOS only**:
 
 ```js
 await web.element(by.web.type('textField')).asSecured().typeText('Hello World!');
@@ -482,13 +482,10 @@ Use `asSecured()` for web pages with secured protocols when regular Detox intera
 
 [native matchers]: matchers.md
 
-[`by.id()`]: matchers.md#byidid
 
 [web view matchers]: webviews.md#matchers
 
-[web view actions]: webviews.md#actions
 
-[web view expectations]: webviews.md#expectations
 
 [`by.web.id()`]: webviews.md#bywebidid
 

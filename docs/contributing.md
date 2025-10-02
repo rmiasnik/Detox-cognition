@@ -36,13 +36,23 @@ All our contributors deserve recognition. We express our gratitude by featuring 
 We plan to launch a "Core Contributor" program for individuals who have significantly contributed to Detox and shown deep understanding of the project while being active in the community. Core contributors will be invited to a private Discord channel for exclusive discussions and will receive a distinguished role on our Discord server.
 
 [Contributor Covenant code of conduct]: contributing/code-of-conduct.md
+
 [Questions]: contributing/questions/asking-questions.md
+
 [Answers]: contributing/questions/answering-questions.md
+
 [Bug Reports]: contributing/reporting-bugs.md
+
 [Feature Suggestions]: contributing/feature-requests.md
+
 [Code Contributions]: contributing/code/overview.md
+
 [Code Reviews]: contributing/code/reviewing-pull-requests.md
+
 [Documentation Enhancements]: contributing/documentation.md
+
 [Discord server]: https://discord.gg/CkD5QKheF5
+
 [Twitter account]: https://twitter.com/detoxe2e
+
 [Release Notes]: https://github.com/wix/Detox/releases

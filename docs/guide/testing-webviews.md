@@ -168,13 +168,22 @@ it('should login successfully', async () => {
 ```
 
 [setup]: ../introduction/environment-setup.md
+
 [api]: ../api/webviews.md
+
 [native-matcher]: ../api/matchers.md
-[content-editable]: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/contentEditable
+
+
 [webelementmatcher]: ../api/webviews.md#webelementmatcher
+
 [matchers-apis]: ../api/webviews.md#matchers
+
 [actions-apis]: ../api/webviews.md#actions
+
 [run-script-api]: ../api/webviews.md#runscriptscript-args
+
 [finding-inner-elements]: #step-2-finding-inner-elements
+
 [at-index-api]: ../api/webviews.md#webnativematcheratindexindexelementmatcher
+
 [`detoxDisableWebKitSecurity`]: ../api/device.md#12-detoxdisablewebkitsecuritydisable-webkit-security-ios-only

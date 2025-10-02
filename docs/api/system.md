@@ -82,8 +82,13 @@ await expect(system.element(by.system.label('Allow'))).not.toExist();
 ```
 
 [`by.system.label(label)`]: #bysystemlabellabel
+
 [`by.system.type(type)`]: #bysystemtypetype
+
 [`tap()`]: #tap
+
 [`toExist()`]: #toexist
+
 [`not`]: #not
+
 [iOS element-type]: https://developer.apple.com/documentation/xctest/xcuielement/elementtype

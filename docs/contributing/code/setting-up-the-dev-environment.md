@@ -73,5 +73,7 @@ gem install xcpretty
 ```
 
 [react-native-cli]: https://www.npmjs.com/package/react-native-cli
+
 [Watchman]: https://facebook.github.io/watchman/
+
 [xcpretty]: https://github.com/xcpretty/xcpretty

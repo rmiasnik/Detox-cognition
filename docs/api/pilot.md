@@ -112,6 +112,5 @@ interface PromptHandler {
 }
 ```
 
-You can refer to the [Pilot Guide] for an example of implementing a `PromptHandler` for OpenAI's service.
+You can refer to the \[Pilot Guide] for an example of implementing a `PromptHandler` for OpenAI's service.
 
-[Detox Pilot Guide]: ../pilot/testing-with-pilot

@@ -392,7 +392,6 @@ await element(by.id('PinchableScrollView')).pinchWithAngle('outward', 'slow', 0)
 
 [`by.type`]: ../api/matchers.md#bytypeclassname
 
-[`Date.prototype.toISOString()`]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toISOString
 
 [`NSDateFormatter`]: https://developer.apple.com/documentation/foundation/dateformatter
 

@@ -1,11 +1,11 @@
 # Environment Setup
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+import Tabs from '[**@theme/Tabs**](https://github.com/theme/Tabs)';
+import TabItem from '[**@theme/TabItem**](https://github.com/theme/TabItem)';
 
-import IntroRN from './partials/_getting-started-rn.md';
-import IntroExpo from './partials/_getting-started-expo.md';
-import IntroOther from './partials/_getting-started-other.mdx';
+import IntroRN from './partials/\_getting-started-rn.md';
+import IntroExpo from './partials/\_getting-started-expo.md';
+import IntroOther from './partials/\_getting-started-other.mdx';
 
 The _Introduction section_ walks you through setting up Detox in your project, one step at a time.
 
@@ -73,7 +73,7 @@ npm install detox-cli --global
 
 On the other hand, if you are fine with running Detox commands with `npx detox ...`, you may skip installing `detox-cli`.
 
-### 2. [MacOS Only] `applesimutils`
+### 2. \[MacOS Only] `applesimutils`
 
 This tool is **required** by Detox to work with iOS simulators. The recommended way to install
 [`applesimutils`](https://github.com/wix/AppleSimulatorUtils) is via [Homebrew](https://brew.sh):

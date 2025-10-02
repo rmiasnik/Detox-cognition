@@ -9,9 +9,9 @@ Welcome to the code changes section! As a contributor, it's essential to underst
 Our collaborative workflow is simple:
 
 1. **Identify an Issue:** If not exists already, create an issue for new features or bug reports, outlining your proposal or the identified problem.
-2. **Propose a Solution:** Open a pull request with a proposed solution to the issue. On complex issues, it's recommended to discuss your approach with the community and maintainers before submitting a PR.
-3. **Engage in Review:** A collaborator will review your pull request. Reviews from other contributors are also encouraged.
-4. **Merge and Release:** After the review, a collaborator will merge your contribution, typically releasing it in the next version of the project.
+1. **Propose a Solution:** Open a pull request with a proposed solution to the issue. On complex issues, it's recommended to discuss your approach with the community and maintainers before submitting a PR.
+1. **Engage in Review:** A collaborator will review your pull request. Reviews from other contributors are also encouraged.
+1. **Merge and Release:** After the review, a collaborator will merge your contribution, typically releasing it in the next version of the project.
 
 We use [GitHub] for managing pull requests, conducting code reviews, and tracking issues.
 
@@ -45,6 +45,9 @@ Here's a high-level overview of the repository structure:
 - 📁 **scripts** - Scripts for building and testing Detox
 
 [GitHub]: https://github.com/wix/Detox
+
 [documentation site docs]: ../documentation.md
+
 [list of example projects]: ./example-projects.md
+
 [CLI docs]: ../../cli/overview.md
